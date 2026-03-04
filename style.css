@@ -1,0 +1,22 @@
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+.font-bangla {
+    font-family: "Hind Siliguri", sans-serif;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* IE & old Edge */
+body {
+  -ms-overflow-style: none;
+}
